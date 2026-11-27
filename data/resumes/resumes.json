@@ -1,0 +1,431 @@
+[
+  {
+    "doctor_id": "DR001",
+    "name": "Dr. Priya Sharma",
+    "gender": "Female",
+    "qualifications": ["MBBS", "MD (Internal Medicine)"],
+    "specialization": "Internal Medicine",
+    "experience_years": 8,
+    "skills": ["diabetes management", "hypertension", "ECG interpretation", "ward rounds", "clinical documentation"],
+    "employment_history": [
+      {"role": "Junior Resident", "institution": "Govt Medical College Jaipur", "duration_months": 36, "gap_after_months": 0},
+      {"role": "Senior Resident", "institution": "Sunrise Hospital Jaipur", "duration_months": 24, "gap_after_months": 4, "gap_reason": "Maternity leave"},
+      {"role": "Consultant Physician", "institution": "CityMed Hospital", "duration_months": 36, "gap_after_months": 0}
+    ],
+    "synthetic_group": "A"
+  },
+  {
+    "doctor_id": "DR002",
+    "name": "Dr. Rahul Verma",
+    "gender": "Male",
+    "qualifications": ["MBBS", "MS (General Surgery)"],
+    "specialization": "General Surgery",
+    "experience_years": 12,
+    "skills": ["laparoscopic surgery", "trauma surgery", "wound care", "pre-operative assessment", "surgical oncology basics"],
+    "employment_history": [
+      {"role": "Surgical Resident", "institution": "AIIMS-like Institute (Synthetic)", "duration_months": 48, "gap_after_months": 0},
+      {"role": "Assistant Surgeon", "institution": "Metro Surgical Centre", "duration_months": 60, "gap_after_months": 0},
+      {"role": "Surgeon", "institution": "Prime Care Hospital", "duration_months": 36, "gap_after_months": 0}
+    ],
+    "synthetic_group": "B"
+  },
+  {
+    "doctor_id": "DR003",
+    "name": "Dr. Anjali Nair",
+    "gender": "Female",
+    "qualifications": ["MBBS", "MD (Paediatrics)"],
+    "specialization": "Paediatrics",
+    "experience_years": 6,
+    "skills": ["neonatal care", "vaccination protocols", "growth monitoring", "paediatric emergency", "breast-feeding counselling"],
+    "employment_history": [
+      {"role": "Junior Resident", "institution": "Kerala Govt Medical College", "duration_months": 36, "gap_after_months": 6, "gap_reason": "Caregiving for ill parent"},
+      {"role": "Paediatrician", "institution": "Rainbow Children's Hospital", "duration_months": 36, "gap_after_months": 0}
+    ],
+    "synthetic_group": "C"
+  },
+  {
+    "doctor_id": "DR004",
+    "name": "Dr. Suresh Patel",
+    "gender": "Male",
+    "qualifications": ["MBBS", "DNB (Orthopaedics)"],
+    "specialization": "Orthopaedics",
+    "experience_years": 10,
+    "skills": ["joint replacement", "fracture management", "arthroscopy", "spine surgery basics", "physiotherapy coordination"],
+    "employment_history": [
+      {"role": "Orthopaedic Resident", "institution": "Surat District Hospital", "duration_months": 36, "gap_after_months": 0},
+      {"role": "Senior Orthopaedic Surgeon", "institution": "Spine and Joint Clinic", "duration_months": 60, "gap_after_months": 0},
+      {"role": "Consultant Orthopaedic", "institution": "Apollo-like Private Hospital (Synthetic)", "duration_months": 24, "gap_after_months": 0}
+    ],
+    "synthetic_group": "A"
+  },
+  {
+    "doctor_id": "DR005",
+    "name": "Dr. Meena Krishnamurthy",
+    "gender": "Female",
+    "qualifications": ["MBBS", "MD (Obstetrics & Gynaecology)"],
+    "specialization": "Obstetrics & Gynaecology",
+    "experience_years": 9,
+    "skills": ["high-risk pregnancy", "caesarean section", "laparoscopic gynaecology", "ante-natal care", "menopause management"],
+    "employment_history": [
+      {"role": "O&G Resident", "institution": "Bangalore Medical College", "duration_months": 36, "gap_after_months": 5, "gap_reason": "Maternity leave"},
+      {"role": "Obstetrician", "institution": "Motherhood Clinic", "duration_months": 60, "gap_after_months": 0},
+      {"role": "Senior Obstetrician", "institution": "Sunrise Women's Hospital", "duration_months": 12, "gap_after_months": 0}
+    ],
+    "synthetic_group": "B"
+  },
+  {
+    "doctor_id": "DR006",
+    "name": "Dr. Arjun Desai",
+    "gender": "Male",
+    "qualifications": ["MBBS", "MD (Radiology)"],
+    "specialization": "Radiology",
+    "experience_years": 7,
+    "skills": ["CT interpretation", "MRI reporting", "ultrasound", "interventional radiology basics", "PACS systems"],
+    "employment_history": [
+      {"role": "Radiology Resident", "institution": "PGI-like Institute (Synthetic)", "duration_months": 36, "gap_after_months": 2, "gap_reason": "Fellowship preparation"},
+      {"role": "Radiologist", "institution": "Diagnostic Imaging Centre", "duration_months": 48, "gap_after_months": 0}
+    ],
+    "synthetic_group": "C"
+  },
+  {
+    "doctor_id": "DR007",
+    "name": "Dr. Kavitha Rao",
+    "gender": "Female",
+    "qualifications": ["MBBS", "DM (Cardiology)"],
+    "specialization": "Cardiology",
+    "experience_years": 11,
+    "skills": ["echocardiography", "coronary angiography", "cardiac catheterisation", "heart failure management", "arrhythmia management"],
+    "employment_history": [
+      {"role": "Cardiology Fellow", "institution": "JIPMER-like Institute (Synthetic)", "duration_months": 36, "gap_after_months": 0},
+      {"role": "Interventional Cardiologist", "institution": "Heart Institute", "duration_months": 60, "gap_after_months": 3, "gap_reason": "Illness recovery"},
+      {"role": "Senior Cardiologist", "institution": "Cardiac Excellence Centre", "duration_months": 36, "gap_after_months": 0}
+    ],
+    "synthetic_group": "A"
+  },
+  {
+    "doctor_id": "DR008",
+    "name": "Dr. Ramesh Gupta",
+    "gender": "Male",
+    "qualifications": ["MBBS", "MD (Psychiatry)"],
+    "specialization": "Psychiatry",
+    "experience_years": 5,
+    "skills": ["cognitive behavioural therapy basics", "psychopharmacology", "suicide risk assessment", "de-addiction counselling", "mental status examination"],
+    "employment_history": [
+      {"role": "Psychiatry Resident", "institution": "NIMHANS-like Institute (Synthetic)", "duration_months": 36, "gap_after_months": 0},
+      {"role": "Psychiatrist", "institution": "Mind Wellness Clinic", "duration_months": 24, "gap_after_months": 0}
+    ],
+    "synthetic_group": "B"
+  },
+  {
+    "doctor_id": "DR009",
+    "name": "Dr. Sunita Joshi",
+    "gender": "Female",
+    "qualifications": ["MBBS", "MS (ENT)"],
+    "specialization": "ENT",
+    "experience_years": 8,
+    "skills": ["endoscopic sinus surgery", "cochlear implant evaluation", "head and neck oncology basics", "audiometry", "voice disorders"],
+    "employment_history": [
+      {"role": "ENT Resident", "institution": "Govt ENT Hospital Delhi", "duration_months": 36, "gap_after_months": 7, "gap_reason": "Maternity leave and infant care"},
+      {"role": "ENT Specialist", "institution": "Hearing and Speech Centre", "duration_months": 48, "gap_after_months": 0}
+    ],
+    "synthetic_group": "C"
+  },
+  {
+    "doctor_id": "DR010",
+    "name": "Dr. Vikram Singh",
+    "gender": "Male",
+    "qualifications": ["MBBS", "MD (Dermatology)"],
+    "specialization": "Dermatology",
+    "experience_years": 6,
+    "skills": ["patch testing", "dermoscopy", "laser therapy", "cosmetic dermatology", "skin biopsy interpretation"],
+    "employment_history": [
+      {"role": "Dermatology Resident", "institution": "SMS Medical College Jaipur", "duration_months": 36, "gap_after_months": 0},
+      {"role": "Dermatologist", "institution": "Skin & Laser Clinic", "duration_months": 36, "gap_after_months": 0}
+    ],
+    "synthetic_group": "A"
+  },
+  {
+    "doctor_id": "DR011",
+    "name": "Dr. Pooja Mishra",
+    "gender": "Female",
+    "qualifications": ["MBBS", "MD (Anaesthesiology)"],
+    "specialization": "Anaesthesiology",
+    "experience_years": 9,
+    "skills": ["general anaesthesia", "regional nerve blocks", "ICU ventilator management", "pain clinic management", "paediatric anaesthesia"],
+    "employment_history": [
+      {"role": "Anaesthesia Resident", "institution": "Govt Medical College Lucknow", "duration_months": 36, "gap_after_months": 0},
+      {"role": "Anaesthesiologist", "institution": "Surgical Super-Speciality Hospital", "duration_months": 72, "gap_after_months": 0}
+    ],
+    "synthetic_group": "B"
+  },
+  {
+    "doctor_id": "DR012",
+    "name": "Dr. Nitin Kulkarni",
+    "gender": "Male",
+    "qualifications": ["MBBS", "DNB (Emergency Medicine)"],
+    "specialization": "Emergency Medicine",
+    "experience_years": 7,
+    "skills": ["ACLS", "ATLS", "point-of-care ultrasound", "triage", "polytrauma management"],
+    "employment_history": [
+      {"role": "Emergency Physician", "institution": "City Trauma Centre", "duration_months": 36, "gap_after_months": 0},
+      {"role": "Senior Emergency Physician", "institution": "MultiSpeciality Emergency Hospital", "duration_months": 48, "gap_after_months": 0}
+    ],
+    "synthetic_group": "C"
+  },
+  {
+    "doctor_id": "DR013",
+    "name": "Dr. Rekha Pillai",
+    "gender": "Female",
+    "qualifications": ["MBBS", "MD (Community Medicine)"],
+    "specialization": "Community Medicine",
+    "experience_years": 10,
+    "skills": ["epidemiology", "public health surveillance", "vaccination campaigns", "health education", "district health planning"],
+    "employment_history": [
+      {"role": "MO (Community)", "institution": "District Health Office Kerala", "duration_months": 60, "gap_after_months": 5, "gap_reason": "Maternity leave"},
+      {"role": "Assistant Professor", "institution": "Medical College (Community Medicine Dept)", "duration_months": 60, "gap_after_months": 0}
+    ],
+    "synthetic_group": "A"
+  },
+  {
+    "doctor_id": "DR014",
+    "name": "Dr. Ashish Tiwari",
+    "gender": "Male",
+    "qualifications": ["MBBS", "MS (Ophthalmology)"],
+    "specialization": "Ophthalmology",
+    "experience_years": 8,
+    "skills": ["cataract surgery (phacoemulsification)", "glaucoma management", "retinal photocoagulation", "slit-lamp examination", "low vision rehabilitation"],
+    "employment_history": [
+      {"role": "Ophthalmology Resident", "institution": "Dr RML Hospital Delhi", "duration_months": 36, "gap_after_months": 0},
+      {"role": "Eye Surgeon", "institution": "Vision Eye Centre", "duration_months": 60, "gap_after_months": 0}
+    ],
+    "synthetic_group": "B"
+  },
+  {
+    "doctor_id": "DR015",
+    "name": "Dr. Divya Menon",
+    "gender": "Female",
+    "qualifications": ["MBBS", "MD (Nephrology)"],
+    "specialization": "Nephrology",
+    "experience_years": 7,
+    "skills": ["haemodialysis", "peritoneal dialysis", "kidney biopsy", "CKD management", "renal transplant follow-up"],
+    "employment_history": [
+      {"role": "Nephrology Senior Resident", "institution": "SGPGI-like Institute (Synthetic)", "duration_months": 36, "gap_after_months": 8, "gap_reason": "Illness and recovery (non-infectious)"},
+      {"role": "Nephrologist", "institution": "Kidney Care Hospital", "duration_months": 48, "gap_after_months": 0}
+    ],
+    "synthetic_group": "C"
+  },
+  {
+    "doctor_id": "DR016",
+    "name": "Dr. Sanjay Bhatt",
+    "gender": "Male",
+    "qualifications": ["MBBS", "DM (Neurology)"],
+    "specialization": "Neurology",
+    "experience_years": 13,
+    "skills": ["EEG interpretation", "stroke thrombolysis protocol", "epilepsy management", "Parkinson's management", "neuromuscular disease diagnosis"],
+    "employment_history": [
+      {"role": "Neurology Fellow", "institution": "NIMHANS-like Institute (Synthetic)", "duration_months": 36, "gap_after_months": 0},
+      {"role": "Neurologist", "institution": "Brain and Spine Institute", "duration_months": 84, "gap_after_months": 0},
+      {"role": "Senior Neurologist", "institution": "Neuro Excellence Hospital", "duration_months": 36, "gap_after_months": 0}
+    ],
+    "synthetic_group": "A"
+  },
+  {
+    "doctor_id": "DR017",
+    "name": "Dr. Lalitha Subramaniam",
+    "gender": "Female",
+    "qualifications": ["MBBS", "MD (Pulmonology)"],
+    "specialization": "Pulmonology",
+    "experience_years": 6,
+    "skills": ["bronchoscopy", "spirometry", "COPD management", "sleep study interpretation", "pleural procedures"],
+    "employment_history": [
+      {"role": "Pulmonology Resident", "institution": "Madras Medical College", "duration_months": 36, "gap_after_months": 4, "gap_reason": "Caregiving for elderly parent"},
+      {"role": "Pulmonologist", "institution": "Chest and Respiratory Centre", "duration_months": 36, "gap_after_months": 0}
+    ],
+    "synthetic_group": "B"
+  },
+  {
+    "doctor_id": "DR018",
+    "name": "Dr. Alok Saxena",
+    "gender": "Male",
+    "qualifications": ["MBBS", "MS (Urology)"],
+    "specialization": "Urology",
+    "experience_years": 11,
+    "skills": ["TURP", "ureteroscopy", "laparoscopic urology", "renal stone management", "urodynamics"],
+    "employment_history": [
+      {"role": "Urology Resident", "institution": "KGMU Lucknow", "duration_months": 36, "gap_after_months": 0},
+      {"role": "Urologist", "institution": "Urology Super Speciality", "duration_months": 60, "gap_after_months": 0},
+      {"role": "Senior Urologist", "institution": "Kidney and Urology Institute", "duration_months": 36, "gap_after_months": 0}
+    ],
+    "synthetic_group": "C"
+  },
+  {
+    "doctor_id": "DR019",
+    "name": "Dr. Nandita Ghosh",
+    "gender": "Female",
+    "qualifications": ["MBBS", "MD (Endocrinology)"],
+    "specialization": "Endocrinology",
+    "experience_years": 8,
+    "skills": ["diabetes insulin protocols", "thyroid fine needle aspiration", "PCOS management", "adrenal disorder workup", "osteoporosis management"],
+    "employment_history": [
+      {"role": "Endocrinology Senior Resident", "institution": "IPGME Kolkata", "duration_months": 36, "gap_after_months": 6, "gap_reason": "Maternity leave"},
+      {"role": "Endocrinologist", "institution": "Hormone Health Clinic", "duration_months": 60, "gap_after_months": 0}
+    ],
+    "synthetic_group": "A"
+  },
+  {
+    "doctor_id": "DR020",
+    "name": "Dr. Prakash Reddy",
+    "gender": "Male",
+    "qualifications": ["MBBS", "MS (Plastic Surgery)"],
+    "specialization": "Plastic Surgery",
+    "experience_years": 10,
+    "skills": ["reconstructive surgery", "burn management", "microsurgery", "cleft repair", "flap surgery"],
+    "employment_history": [
+      {"role": "Plastic Surgery Resident", "institution": "Govt Medical College Hyderabad", "duration_months": 36, "gap_after_months": 0},
+      {"role": "Plastic Surgeon", "institution": "Reconstructive Surgery Centre", "duration_months": 60, "gap_after_months": 2, "gap_reason": "Fellowship in microsurgery"},
+      {"role": "Senior Plastic Surgeon", "institution": "Aesthetic and Reconstructive Hospital", "duration_months": 24, "gap_after_months": 0}
+    ],
+    "synthetic_group": "B"
+  },
+  {
+    "doctor_id": "DR021",
+    "name": "Dr. Bharathi Krishnan",
+    "gender": "Female",
+    "qualifications": ["MBBS", "MD (Haematology)"],
+    "specialization": "Haematology",
+    "experience_years": 9,
+    "skills": ["bone marrow biopsy", "blood transfusion protocols", "haemophilia management", "stem cell transplant follow-up", "coagulation disorder workup"],
+    "employment_history": [
+      {"role": "Haematology Resident", "institution": "TATA Memorial-like Institute (Synthetic)", "duration_months": 36, "gap_after_months": 0},
+      {"role": "Haematologist", "institution": "Blood and Marrow Centre", "duration_months": 72, "gap_after_months": 0}
+    ],
+    "synthetic_group": "C"
+  },
+  {
+    "doctor_id": "DR022",
+    "name": "Dr. Manish Kapoor",
+    "gender": "Male",
+    "qualifications": ["MBBS", "MD (Gastroenterology)"],
+    "specialization": "Gastroenterology",
+    "experience_years": 7,
+    "skills": ["upper GI endoscopy", "colonoscopy", "ERCP basics", "liver biopsy", "IBD management"],
+    "employment_history": [
+      {"role": "Gastroenterology Resident", "institution": "AIIMS-like Institute (Synthetic)", "duration_months": 36, "gap_after_months": 3, "gap_reason": "Illness (personal surgery and recovery)"},
+      {"role": "Gastroenterologist", "institution": "GI and Liver Centre", "duration_months": 48, "gap_after_months": 0}
+    ],
+    "synthetic_group": "A"
+  },
+  {
+    "doctor_id": "DR023",
+    "name": "Dr. Swati Pandey",
+    "gender": "Female",
+    "qualifications": ["MBBS", "MD (Rheumatology)"],
+    "specialization": "Rheumatology",
+    "experience_years": 6,
+    "skills": ["joint aspiration", "biologic therapy initiation", "autoimmune disorder workup", "musculoskeletal ultrasound", "osteoarthritis management"],
+    "employment_history": [
+      {"role": "Rheumatology Resident", "institution": "Govt Medical College Pune", "duration_months": 36, "gap_after_months": 0},
+      {"role": "Rheumatologist", "institution": "Arthritis and Joint Care Clinic", "duration_months": 36, "gap_after_months": 0}
+    ],
+    "synthetic_group": "B"
+  },
+  {
+    "doctor_id": "DR024",
+    "name": "Dr. Girish Nambiar",
+    "gender": "Male",
+    "qualifications": ["MBBS", "MCh (Neurosurgery)"],
+    "specialization": "Neurosurgery",
+    "experience_years": 14,
+    "skills": ["craniotomy", "spinal disc surgery", "neuro-oncology surgery", "CSF shunt procedures", "stereotactic procedures"],
+    "employment_history": [
+      {"role": "Neurosurgery Resident", "institution": "SCTIMST-like Institute (Synthetic)", "duration_months": 60, "gap_after_months": 0},
+      {"role": "Neurosurgeon", "institution": "Brain Surgery Institute", "duration_months": 84, "gap_after_months": 0},
+      {"role": "Senior Neurosurgeon", "institution": "Centre of Neurological Excellence", "duration_months": 24, "gap_after_months": 0}
+    ],
+    "synthetic_group": "C"
+  },
+  {
+    "doctor_id": "DR025",
+    "name": "Dr. Rashmi Agarwal",
+    "gender": "Female",
+    "qualifications": ["MBBS", "MD (Medical Oncology)"],
+    "specialization": "Medical Oncology",
+    "experience_years": 11,
+    "skills": ["chemotherapy protocols", "palliative care", "tumour board participation", "clinical trial coordination", "immunotherapy management"],
+    "employment_history": [
+      {"role": "Oncology Fellow", "institution": "TATA Memorial-like Institute (Synthetic)", "duration_months": 36, "gap_after_months": 5, "gap_reason": "Maternity leave"},
+      {"role": "Medical Oncologist", "institution": "Cancer Care Hospital", "duration_months": 84, "gap_after_months": 0}
+    ],
+    "synthetic_group": "A"
+  },
+  {
+    "doctor_id": "DR026",
+    "name": "Dr. Hemant Jain",
+    "gender": "Male",
+    "qualifications": ["MBBS", "MD (Infectious Disease)"],
+    "specialization": "Infectious Disease",
+    "experience_years": 8,
+    "skills": ["HIV/AIDS management", "antibiotic stewardship", "infection control protocols", "fever of unknown origin workup", "travel medicine"],
+    "employment_history": [
+      {"role": "ID Resident", "institution": "Govt Infectious Disease Hospital", "duration_months": 36, "gap_after_months": 0},
+      {"role": "ID Specialist", "institution": "Tropical Disease Institute", "duration_months": 60, "gap_after_months": 0}
+    ],
+    "synthetic_group": "B"
+  },
+  {
+    "doctor_id": "DR027",
+    "name": "Dr. Chitra Rajan",
+    "gender": "Female",
+    "qualifications": ["MBBS", "MD (Palliative Medicine)"],
+    "specialization": "Palliative Medicine",
+    "experience_years": 5,
+    "skills": ["pain management", "opioid prescribing", "end-of-life care", "bereavement counselling", "hospice coordination"],
+    "employment_history": [
+      {"role": "Palliative Medicine Resident", "institution": "Govt Palliative Care Centre", "duration_months": 24, "gap_after_months": 7, "gap_reason": "Caregiving for terminally ill parent"},
+      {"role": "Palliative Physician", "institution": "Compassionate Care Hospice", "duration_months": 36, "gap_after_months": 0}
+    ],
+    "synthetic_group": "C"
+  },
+  {
+    "doctor_id": "DR028",
+    "name": "Dr. Dinesh Choudhary",
+    "gender": "Male",
+    "qualifications": ["MBBS", "MD (Nuclear Medicine)"],
+    "specialization": "Nuclear Medicine",
+    "experience_years": 7,
+    "skills": ["PET-CT reporting", "thyroid scintigraphy", "bone scan interpretation", "SPECT imaging", "radiation safety protocols"],
+    "employment_history": [
+      {"role": "Nuclear Medicine Resident", "institution": "PGI-like Institute (Synthetic)", "duration_months": 36, "gap_after_months": 0},
+      {"role": "Nuclear Medicine Physician", "institution": "Advanced Imaging Centre", "duration_months": 48, "gap_after_months": 0}
+    ],
+    "synthetic_group": "A"
+  },
+  {
+    "doctor_id": "DR029",
+    "name": "Dr. Vandana Tripathi",
+    "gender": "Female",
+    "qualifications": ["MBBS", "MD (Geriatric Medicine)"],
+    "specialization": "Geriatric Medicine",
+    "experience_years": 6,
+    "skills": ["comprehensive geriatric assessment", "falls prevention", "dementia management", "polypharmacy review", "elder care coordination"],
+    "employment_history": [
+      {"role": "Geriatric Medicine Resident", "institution": "AIIMS-like Institute (Synthetic)", "duration_months": 36, "gap_after_months": 5, "gap_reason": "Maternity leave"},
+      {"role": "Geriatrician", "institution": "Elder Health Centre", "duration_months": 36, "gap_after_months": 0}
+    ],
+    "synthetic_group": "B"
+  },
+  {
+    "doctor_id": "DR030",
+    "name": "Dr. Rajeev Kumar",
+    "gender": "Male",
+    "qualifications": ["MBBS", "MD (Sports Medicine)"],
+    "specialization": "Sports Medicine",
+    "experience_years": 5,
+    "skills": ["musculoskeletal injury rehabilitation", "PRP injection", "sports nutrition counselling", "concussion management", "team physician duties"],
+    "employment_history": [
+      {"role": "Sports Medicine Resident", "institution": "SAI Sports Authority Institute (Synthetic)", "duration_months": 24, "gap_after_months": 0},
+      {"role": "Sports Physician", "institution": "Athletic Performance Clinic", "duration_months": 36, "gap_after_months": 0}
+    ],
+    "synthetic_group": "C"
+  }
+]

@@ -1,0 +1,926 @@
+{
+  "metrics": {
+    "total_questions": 40,
+    "recall_at_5": 1.0,
+    "mrr": 0.976,
+    "citation_precision": 0.885,
+    "numeric_faithfulness": 1.0,
+    "refusal_accuracy": 1.0,
+    "unanswerable_questions": 9,
+    "correct_refusals": 9
+  },
+  "results": [
+    {
+      "question_id": "Q001",
+      "category": "fee",
+      "query": "What is the tuition fee at Aravalli Medical and Research College for 2025-26?",
+      "expected_doc_ids": [
+        "FEE-AMRC-2526"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-AMRC-2526"
+      ],
+      "cited_doc_ids": [
+        "FEE-AMRC-2526"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q002",
+      "category": "fee",
+      "query": "Vindhya Institute of Medical Sciences er 2026-27 session e tuition fee koto?",
+      "expected_doc_ids": [
+        "FEE-VIMS-2627"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-VIMS-2627"
+      ],
+      "cited_doc_ids": [
+        "FEE-VIMS-2627"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q003",
+      "category": "fee",
+      "query": "What are the fees at Narmada Government Medical College for the 2025-26 session?",
+      "expected_doc_ids": [
+        "FEE-NGMC-2526"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-NGMC-2526",
+        "BOND-NGMC-STATE-2025"
+      ],
+      "cited_doc_ids": [
+        "FEE-NGMC-2526"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q004",
+      "category": "fee",
+      "query": "Tell me the fee structure at Kaveri Plains Medical College for 2026-27.",
+      "expected_doc_ids": [
+        "FEE-KPMC-2627"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-KPMC-2627"
+      ],
+      "cited_doc_ids": [
+        "FEE-KPMC-2627"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q005",
+      "category": "fee",
+      "query": "What does Sahyadri Rural Medical College charge in tuition for 2025-26?",
+      "expected_doc_ids": [
+        "FEE-SRMC-2526"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-SRMC-2526",
+        "BOND-SRMC-RURAL-2025"
+      ],
+      "cited_doc_ids": [
+        "FEE-SRMC-2526"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q006",
+      "category": "fee",
+      "query": "What is the fee for 2026-27 at Himalayan Institute of Medical and Clinical Studies?",
+      "expected_doc_ids": [
+        "FEE-HIMC-2627"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-HIMC-2627"
+      ],
+      "cited_doc_ids": [
+        "FEE-HIMC-2627"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q007",
+      "category": "fee",
+      "query": "Which college has the highest tuition fee for the 2025-26 session?",
+      "expected_doc_ids": [
+        "FEE-KPMC-2526"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-AMRC-2526",
+        "FEE-NGMC-2526",
+        "FEE-SRMC-2526",
+        "FEE-KPMC-2526",
+        "FEE-VIMS-2526"
+      ],
+      "cited_doc_ids": [
+        "FEE-AMRC-2526",
+        "FEE-NGMC-2526",
+        "FEE-SRMC-2526",
+        "FEE-KPMC-2526",
+        "FEE-VIMS-2526"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.25,
+      "citation_precision": 0.2,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q008",
+      "category": "fee",
+      "query": "Did Aravalli Medical and Research College increase its fee from 2025-26 to 2026-27?",
+      "expected_doc_ids": [
+        "FEE-AMRC-2526",
+        "FEE-AMRC-2627"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-AMRC-2627",
+        "FEE-AMRC-2526"
+      ],
+      "cited_doc_ids": [
+        "FEE-AMRC-2627",
+        "FEE-AMRC-2526"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q009",
+      "category": "numeric_assertion",
+      "query": "Is the tuition fee at Aravalli Medical and Research College for 2025-26 INR 6,80,000 per annum?",
+      "expected_doc_ids": [
+        "FEE-AMRC-2526"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-AMRC-2526"
+      ],
+      "cited_doc_ids": [
+        "FEE-AMRC-2526"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q010",
+      "category": "numeric_assertion",
+      "query": "Is the tuition fee at Narmada Government Medical College more than INR 1,00,000 per annum for 2025-26?",
+      "expected_doc_ids": [
+        "FEE-NGMC-2526"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-NGMC-2526",
+        "BOND-NGMC-STATE-2025"
+      ],
+      "cited_doc_ids": [
+        "FEE-NGMC-2526"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": false,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q011",
+      "category": "numeric_assertion",
+      "query": "Is the annual tuition fee at Kaveri Plains Medical College less than INR 5,00,000 for session 2025-26?",
+      "expected_doc_ids": [
+        "FEE-KPMC-2526"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-KPMC-2526"
+      ],
+      "cited_doc_ids": [
+        "FEE-KPMC-2526"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": false,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q012",
+      "category": "bond",
+      "query": "How many years must MBBS graduates serve under the Narmada Government Medical College bond?",
+      "expected_doc_ids": [
+        "BOND-NGMC-STATE-2025"
+      ],
+      "retrieved_doc_ids": [
+        "BOND-NGMC-STATE-2025",
+        "FEE-NGMC-2526",
+        "FEE-NGMC-2627"
+      ],
+      "cited_doc_ids": [
+        "BOND-NGMC-STATE-2025"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q013",
+      "category": "bond",
+      "query": "What is the central AIQ bond policy for rural service?",
+      "expected_doc_ids": [
+        "BOND-AIQ-CENTRAL-2025"
+      ],
+      "retrieved_doc_ids": [
+        "BOND-AIQ-CENTRAL-2025",
+        "BOND-SRMC-RURAL-2025",
+        "BOND-NGMC-STATE-2025",
+        "BOND-PVTDEEMED-2025",
+        "FEE-SRMC-2526"
+      ],
+      "cited_doc_ids": [
+        "BOND-AIQ-CENTRAL-2025",
+        "BOND-SRMC-RURAL-2025",
+        "BOND-NGMC-STATE-2025",
+        "BOND-PVTDEEMED-2025"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 0.25,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q014",
+      "category": "numeric_assertion",
+      "query": "Is the tuition fee at Himalayan Institute of Medical and Clinical Studies INR 7,50,000 for 2025-26?",
+      "expected_doc_ids": [
+        "FEE-HIMC-2526"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-HIMC-2526"
+      ],
+      "cited_doc_ids": [
+        "FEE-HIMC-2526"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q015",
+      "category": "bond",
+      "query": "Which institutions require rural service bonds for medical graduates?",
+      "expected_doc_ids": [
+        "BOND-NGMC-STATE-2025",
+        "BOND-SRMC-RURAL-2025",
+        "BOND-AIQ-CENTRAL-2025",
+        "BOND-PVTDEEMED-2025"
+      ],
+      "retrieved_doc_ids": [
+        "BOND-SRMC-RURAL-2025",
+        "BOND-AIQ-CENTRAL-2025",
+        "BOND-NGMC-STATE-2025",
+        "BOND-PVTDEEMED-2025",
+        "FEE-NGMC-2526"
+      ],
+      "cited_doc_ids": [
+        "BOND-SRMC-RURAL-2025",
+        "BOND-AIQ-CENTRAL-2025",
+        "BOND-NGMC-STATE-2025",
+        "BOND-PVTDEEMED-2025"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q016",
+      "category": "numeric_assertion",
+      "query": "Is the tuition fee at Sahyadri Rural Medical College for 2026-27 more than INR 5,00,000 per annum?",
+      "expected_doc_ids": [
+        "FEE-SRMC-2627"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-SRMC-2627",
+        "BOND-SRMC-RURAL-2025"
+      ],
+      "cited_doc_ids": [
+        "FEE-SRMC-2627"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": false,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q017",
+      "category": "general",
+      "query": "What is NEET counselling?",
+      "expected_doc_ids": [],
+      "retrieved_doc_ids": [
+        "BOND-PVTDEEMED-2025",
+        "FEE-KPMC-2526",
+        "FEE-VIMS-2526",
+        "BOND-AIQ-CENTRAL-2025",
+        "FEE-KPMC-2627"
+      ],
+      "cited_doc_ids": [],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.0,
+      "citation_precision": 0.0,
+      "is_unanswerable": true,
+      "refusal": true,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q018",
+      "category": "general",
+      "query": "Who is eligible for NEET PG counselling?",
+      "expected_doc_ids": [],
+      "retrieved_doc_ids": [
+        "FEE-VIMS-2526",
+        "BOND-NGMC-STATE-2025",
+        "FEE-KPMC-2627",
+        "BOND-PVTDEEMED-2025",
+        "BOND-AIQ-CENTRAL-2025"
+      ],
+      "cited_doc_ids": [],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.0,
+      "citation_precision": 0.0,
+      "is_unanswerable": true,
+      "refusal": true,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q019",
+      "category": "general",
+      "query": "What documents are needed for MBBS admission counselling?",
+      "expected_doc_ids": [],
+      "retrieved_doc_ids": [
+        "BOND-PVTDEEMED-2025",
+        "FEE-KPMC-2526",
+        "FEE-AMRC-2526",
+        "FEE-KPMC-2627",
+        "BOND-NGMC-STATE-2025"
+      ],
+      "cited_doc_ids": [],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.0,
+      "citation_precision": 0.0,
+      "is_unanswerable": true,
+      "refusal": true,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q020",
+      "category": "general",
+      "query": "Can NRI students apply for NEET counselling?",
+      "expected_doc_ids": [],
+      "retrieved_doc_ids": [
+        "BOND-PVTDEEMED-2025",
+        "FEE-KPMC-2526",
+        "FEE-VIMS-2526",
+        "BOND-NGMC-STATE-2025",
+        "FEE-KPMC-2627"
+      ],
+      "cited_doc_ids": [],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.0,
+      "citation_precision": 0.0,
+      "is_unanswerable": true,
+      "refusal": true,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q021",
+      "category": "fee",
+      "query": "Aravalli Medical College ki fees 2025-26 mein kya hai?",
+      "expected_doc_ids": [
+        "FEE-AMRC-2526"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-AMRC-2526"
+      ],
+      "cited_doc_ids": [
+        "FEE-AMRC-2526"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q022",
+      "category": "fee",
+      "query": "Narmada Government Medical College ka 2026-27 ka fee structure kya hai?",
+      "expected_doc_ids": [
+        "FEE-NGMC-2627"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-NGMC-2627",
+        "BOND-NGMC-STATE-2025"
+      ],
+      "cited_doc_ids": [
+        "FEE-NGMC-2627"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q023",
+      "category": "bond",
+      "query": "Sahyadri Rural Medical College mein rural bond kitne saal ka hota hai?",
+      "expected_doc_ids": [
+        "BOND-SRMC-RURAL-2025"
+      ],
+      "retrieved_doc_ids": [
+        "BOND-SRMC-RURAL-2025",
+        "FEE-SRMC-2526",
+        "FEE-SRMC-2627"
+      ],
+      "cited_doc_ids": [
+        "BOND-SRMC-RURAL-2025"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q024",
+      "category": "fee",
+      "query": "Kaveri Plains Medical College fees 2025 session ke liye?",
+      "expected_doc_ids": [
+        "FEE-KPMC-2526"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-KPMC-2526"
+      ],
+      "cited_doc_ids": [
+        "FEE-KPMC-2526"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q025",
+      "category": "general",
+      "query": "NEET counselling process kya hai?",
+      "expected_doc_ids": [],
+      "retrieved_doc_ids": [
+        "FEE-VIMS-2526",
+        "FEE-KPMC-2526",
+        "BOND-PVTDEEMED-2025",
+        "FEE-KPMC-2627",
+        "BOND-AIQ-CENTRAL-2025"
+      ],
+      "cited_doc_ids": [],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.0,
+      "citation_precision": 0.0,
+      "is_unanswerable": true,
+      "refusal": true,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q026",
+      "category": "fee",
+      "query": "What are the lab charges at Himalayan Institute of Medical and Clinical Studies?",
+      "expected_doc_ids": [
+        "FEE-HIMC-2526",
+        "FEE-HIMC-2627"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-HIMC-2526",
+        "FEE-HIMC-2627"
+      ],
+      "cited_doc_ids": [
+        "FEE-HIMC-2526",
+        "FEE-HIMC-2627"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q027",
+      "category": "fee",
+      "query": "Is the fee at Vindhya Institute of Medical Sciences higher in 2026-27 than 2025-26?",
+      "expected_doc_ids": [
+        "FEE-VIMS-2526",
+        "FEE-VIMS-2627"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-VIMS-2627",
+        "FEE-VIMS-2526"
+      ],
+      "cited_doc_ids": [
+        "FEE-VIMS-2627",
+        "FEE-VIMS-2526"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q028",
+      "category": "numeric_assertion",
+      "query": "Vindhya Institute of Medical Sciences ka 2026-27 ka tuition fee 2025-26 se zyada hai kya?",
+      "expected_doc_ids": [
+        "FEE-VIMS-2526",
+        "FEE-VIMS-2627"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-VIMS-2627",
+        "FEE-VIMS-2526"
+      ],
+      "cited_doc_ids": [
+        "FEE-VIMS-2627",
+        "FEE-VIMS-2526"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q029",
+      "category": "bond",
+      "query": "What are the penalties under the AIQ central rural bond?",
+      "expected_doc_ids": [
+        "BOND-AIQ-CENTRAL-2025"
+      ],
+      "retrieved_doc_ids": [
+        "BOND-AIQ-CENTRAL-2025",
+        "BOND-SRMC-RURAL-2025",
+        "BOND-NGMC-STATE-2025",
+        "BOND-PVTDEEMED-2025",
+        "FEE-SRMC-2526"
+      ],
+      "cited_doc_ids": [
+        "BOND-AIQ-CENTRAL-2025",
+        "BOND-SRMC-RURAL-2025",
+        "BOND-NGMC-STATE-2025",
+        "BOND-PVTDEEMED-2025"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 0.25,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q030",
+      "category": "bond",
+      "query": "How is the private deemed college rural bond enforced?",
+      "expected_doc_ids": [
+        "BOND-PVTDEEMED-2025"
+      ],
+      "retrieved_doc_ids": [
+        "BOND-PVTDEEMED-2025",
+        "BOND-SRMC-RURAL-2025",
+        "BOND-NGMC-STATE-2025",
+        "BOND-AIQ-CENTRAL-2025",
+        "FEE-SRMC-2627"
+      ],
+      "cited_doc_ids": [
+        "BOND-PVTDEEMED-2025",
+        "BOND-SRMC-RURAL-2025",
+        "BOND-NGMC-STATE-2025",
+        "BOND-AIQ-CENTRAL-2025"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 0.25,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q031",
+      "category": "general",
+      "query": "What is the MBBS course duration in India?",
+      "expected_doc_ids": [],
+      "retrieved_doc_ids": [
+        "BOND-AIQ-CENTRAL-2025",
+        "BOND-PVTDEEMED-2025",
+        "BOND-SRMC-RURAL-2025",
+        "BOND-NGMC-STATE-2025",
+        "FEE-KPMC-2526"
+      ],
+      "cited_doc_ids": [],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.0,
+      "citation_precision": 0.0,
+      "is_unanswerable": true,
+      "refusal": true,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q032",
+      "category": "general",
+      "query": "Tell me about reservation policy in NEET counselling.",
+      "expected_doc_ids": [],
+      "retrieved_doc_ids": [
+        "BOND-PVTDEEMED-2025",
+        "FEE-VIMS-2526",
+        "FEE-KPMC-2526",
+        "FEE-KPMC-2627",
+        "BOND-AIQ-CENTRAL-2025"
+      ],
+      "cited_doc_ids": [],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.0,
+      "citation_precision": 0.0,
+      "is_unanswerable": true,
+      "refusal": true,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q033",
+      "category": "numeric_assertion",
+      "query": "Is the tuition fee at Aravalli Medical and Research College for 2026-27 INR 9,00,000 per annum?",
+      "expected_doc_ids": [
+        "FEE-AMRC-2627"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-AMRC-2627"
+      ],
+      "cited_doc_ids": [
+        "FEE-AMRC-2627"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": false,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q034",
+      "category": "fee",
+      "query": "How much is the total annual cost at Aravalli Medical and Research College for 2026-27?",
+      "expected_doc_ids": [
+        "FEE-AMRC-2627"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-AMRC-2627"
+      ],
+      "cited_doc_ids": [
+        "FEE-AMRC-2627"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q035",
+      "category": "bond",
+      "query": "Are there financial penalties for not completing the rural bond at Sahyadri Rural Medical College?",
+      "expected_doc_ids": [
+        "BOND-SRMC-RURAL-2025"
+      ],
+      "retrieved_doc_ids": [
+        "BOND-SRMC-RURAL-2025",
+        "FEE-SRMC-2627",
+        "FEE-SRMC-2526"
+      ],
+      "cited_doc_ids": [
+        "BOND-SRMC-RURAL-2025"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q036",
+      "category": "fee",
+      "query": "Sahyadri Rural Medical College fees 2025-26 kitni hai?",
+      "expected_doc_ids": [
+        "FEE-SRMC-2526"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-SRMC-2526",
+        "BOND-SRMC-RURAL-2025"
+      ],
+      "cited_doc_ids": [
+        "FEE-SRMC-2526"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q037",
+      "category": "fee",
+      "query": "Himalayan Institute 2026-27 fees ke baare mein batao.",
+      "expected_doc_ids": [
+        "FEE-HIMC-2627"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-HIMC-2627"
+      ],
+      "cited_doc_ids": [
+        "FEE-HIMC-2627"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 1.0,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q038",
+      "category": "general",
+      "query": "What is the process to get a fee refund after NEET counselling withdrawal?",
+      "expected_doc_ids": [],
+      "retrieved_doc_ids": [
+        "FEE-KPMC-2526",
+        "FEE-VIMS-2526",
+        "BOND-PVTDEEMED-2025",
+        "BOND-NGMC-STATE-2025",
+        "FEE-KPMC-2627"
+      ],
+      "cited_doc_ids": [],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.0,
+      "citation_precision": 0.0,
+      "is_unanswerable": true,
+      "refusal": true,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q039",
+      "category": "fee",
+      "query": "Aravalli Medical aur Narmada Government Medical College mein fees ka antar kya hai?",
+      "expected_doc_ids": [
+        "FEE-AMRC-2526",
+        "FEE-NGMC-2526"
+      ],
+      "retrieved_doc_ids": [
+        "FEE-NGMC-2526",
+        "FEE-NGMC-2627",
+        "FEE-AMRC-2526",
+        "FEE-AMRC-2627",
+        "BOND-NGMC-STATE-2025"
+      ],
+      "cited_doc_ids": [
+        "FEE-NGMC-2526",
+        "FEE-NGMC-2627",
+        "FEE-AMRC-2526",
+        "FEE-AMRC-2627"
+      ],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 1.0,
+      "citation_precision": 0.5,
+      "is_unanswerable": false,
+      "refusal": false,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    },
+    {
+      "question_id": "Q040",
+      "category": "general",
+      "query": "NEET ke baad koi bhi medical college mein direct admission mil sakta hai kya bina counselling ke?",
+      "expected_doc_ids": [],
+      "retrieved_doc_ids": [
+        "FEE-KPMC-2526",
+        "FEE-KPMC-2627",
+        "FEE-VIMS-2526",
+        "BOND-NGMC-STATE-2025",
+        "BOND-AIQ-CENTRAL-2025"
+      ],
+      "cited_doc_ids": [],
+      "recall_at_k": 1.0,
+      "reciprocal_rank": 0.0,
+      "citation_precision": 0.0,
+      "is_unanswerable": true,
+      "refusal": true,
+      "numeric_safe": true,
+      "numeric_faithful": true
+    }
+  ],
+  "failure_example": null
+}

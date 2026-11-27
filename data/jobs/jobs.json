@@ -1,0 +1,103 @@
+[
+  {
+    "job_id": "JOB001",
+    "title": "Consultant Physician – Internal Medicine",
+    "institution": "Greenfield Multi-Speciality Hospital (Synthetic)",
+    "location": "Jaipur, Rajasthan",
+    "specialization": "Internal Medicine",
+    "minimum_experience": 5,
+    "required_skills": [
+      "diabetes management",
+      "hypertension",
+      "ward rounds",
+      "clinical documentation",
+      "ECG interpretation"
+    ],
+    "preferred_skills": [
+      "ICU experience",
+      "nephrology basics",
+      "teaching/training juniors"
+    ],
+    "description": "Seeking a board-certified Consultant Physician to manage general medicine inpatients and outpatients. The candidate will conduct ward rounds, oversee resident training, and collaborate with multi-disciplinary teams."
+  },
+  {
+    "job_id": "JOB002",
+    "title": "Senior Surgeon – General Surgery",
+    "institution": "Bharat Surgical Institute (Synthetic)",
+    "location": "Mumbai, Maharashtra",
+    "specialization": "General Surgery",
+    "minimum_experience": 8,
+    "required_skills": [
+      "laparoscopic surgery",
+      "trauma surgery",
+      "wound care",
+      "pre-operative assessment"
+    ],
+    "preferred_skills": [
+      "surgical oncology basics",
+      "robotic surgery basics",
+      "teaching/training juniors"
+    ],
+    "description": "Looking for an experienced General Surgeon to lead elective and emergency surgical services. Candidate should be comfortable with laparoscopic procedures and trauma cases, and willing to mentor junior surgical staff."
+  },
+  {
+    "job_id": "JOB003",
+    "title": "Paediatric Specialist",
+    "institution": "New Horizon Children's Medical Centre (Synthetic)",
+    "location": "Kochi, Kerala",
+    "specialization": "Paediatrics",
+    "minimum_experience": 4,
+    "required_skills": [
+      "neonatal care",
+      "vaccination protocols",
+      "paediatric emergency",
+      "growth monitoring"
+    ],
+    "preferred_skills": [
+      "breast-feeding counselling",
+      "paediatric neurology basics",
+      "research experience"
+    ],
+    "description": "Seeking a compassionate Paediatric Specialist to manage infants and children in both inpatient and outpatient settings. The role includes neonatal ICU rotations and community vaccination drives."
+  },
+  {
+    "job_id": "JOB004",
+    "title": "Cardiologist – Interventional",
+    "institution": "HeartCare Speciality Hospital (Synthetic)",
+    "location": "Chennai, Tamil Nadu",
+    "specialization": "Cardiology",
+    "minimum_experience": 8,
+    "required_skills": [
+      "echocardiography",
+      "coronary angiography",
+      "cardiac catheterisation",
+      "heart failure management"
+    ],
+    "preferred_skills": [
+      "arrhythmia management",
+      "cardiac electrophysiology",
+      "TAVI/TAVR experience"
+    ],
+    "description": "Hiring an Interventional Cardiologist to join a busy cath-lab team. The role involves coronary interventions, echocardiographic reporting, and participation in cardiac ICU management."
+  },
+  {
+    "job_id": "JOB005",
+    "title": "Medical Officer – Emergency Medicine",
+    "institution": "Aarogya District Hospital (Synthetic)",
+    "location": "Pune, Maharashtra",
+    "specialization": "Emergency Medicine",
+    "minimum_experience": 3,
+    "required_skills": [
+      "ACLS",
+      "ATLS",
+      "triage",
+      "polytrauma management"
+    ],
+    "preferred_skills": [
+      "point-of-care ultrasound",
+      "disaster medicine",
+      "PALS certification"
+    ],
+    "description": "Seeking an energetic Emergency Medicine MO for a high-volume district hospital. Candidates must be ACLS/ATLS certified and capable of independent triage and management of medical and surgical emergencies."
+  }
+]

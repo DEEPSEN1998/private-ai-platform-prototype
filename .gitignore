@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Sentence-transformers / HuggingFace model cache
+.cache/
+*.safetensors
+*.bin
+*.onnx
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+*.tmp
+validate_docs.py
+
+# Temporary / scratch / logs
+tmp/
+temp/
+*.temp
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
